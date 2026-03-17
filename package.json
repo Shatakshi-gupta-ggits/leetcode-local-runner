@@ -1,0 +1,53 @@
+{
+  "name": "leetcode-local-runner",
+  "version": "2.0.0",
+  "description": "🚀 Professional CLI tool to automatically compile and run LeetCode Java solutions locally with zero configuration",
+  "main": "lc-watch.js",
+  "bin": {
+    "leetcode-watch": "./lc-watch.js"
+  },
+  "scripts": {
+    "start": "node lc-watch.js",
+    "test": "node lc-watch.js --auto-run"
+  },
+  "keywords": [
+    "leetcode",
+    "java",
+    "cli",
+    "algorithm",
+    "competitive-programming",
+    "local-runner",
+    "code-runner",
+    "java-compiler",
+    "development-tools",
+    "automation"
+  ],
+  "author": {
+    "name": "Shatakshi Gupta",
+    "email": "shatakshi.gupta@example.com",
+    "url": "https://github.com/Shatakshi-gupta-ggits"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Shatakshi-gupta-ggits/leetcode-local-runner.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Shatakshi-gupta-ggits/leetcode-local-runner/issues"
+  },
+  "homepage": "https://github.com/Shatakshi-gupta-ggits/leetcode-local-runner#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "os": [
+    "win32",
+    "darwin",
+    "linux"
+  ],
+  "preferGlobal": true,
+  "files": [
+    "lc-watch.js",
+    "README.md",
+    "LICENSE"
+  ]
+}
